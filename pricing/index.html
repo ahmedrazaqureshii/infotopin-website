@@ -1170,6 +1170,33 @@ header .nav-links.open{display:flex}
 .compare th:first-child,.compare td:first-child{padding-left:10px}
 .compare thead th{font-size:11px;letter-spacing:-.02em}
 }
+
+/* Separated sections: alternating full width bands on Home.
+   Hero sky stays, footer black stays. Separation by background
+   and spacing only, no hard border lines between sections. */
+#page-home>section{padding:64px 0}
+#page-home>section.band-white{background:#fff}
+#page-home>section.band-grey{background:#f6f6f6}
+#page-home>section.band-tint{background:#fdf1f1}
+#page-home .sec-head{margin-inline:auto;text-align:center}
+/* Card contrast on each band */
+#page-home .band-grey .how2-auto{background:#fff}
+#page-home .band-grey .how2-card{background:#f6f6f6;box-shadow:none}
+#page-home .band-grey .how2-slot{background:#fff}
+#page-home .band-grey .how2-bar .track{background:#e2e2e2}
+#page-home .band-tint .anno-row{background:#fff}
+#page-home .band-tint .anno-row.picked{background:#fff;box-shadow:0 6px 18px rgba(188,2,2,.09)}
+#page-home .band-tint .anno-row .vol-bar{background:#f1e0e0!important}
+#page-home .band-tint .billing-toggle{background:#fff}
+#page-home .band-tint .plan{background:#fff}
+#page-home .band-tint .plan.featured{background:#fbe3e3}
+.compare-wrap{border:none;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+/* FAQ list centered under its centered heading, Home and Pricing */
+.faq{width:100%;max-width:760px;margin-inline:auto}
+#page-pricing .sec-head{margin-inline:auto;text-align:center}
+@media(max-width:640px){
+#page-home>section{padding:48px 0}
+}
 </style>
 </head>
 <body>
