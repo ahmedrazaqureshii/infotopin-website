@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://infotopin.com/</loc></url>
-<url><loc>https://infotopin.com/how-to-use/</loc></url>
-<url><loc>https://infotopin.com/pricing/</loc></url>
-<url><loc>https://infotopin.com/about/</loc></url>
-<url><loc>https://infotopin.com/contact/</loc></url>
-<url><loc>https://infotopin.com/terms-and-conditions/</loc></url>
+<url><loc>https://infotopin.com/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://infotopin.com/how-to-use/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://infotopin.com/pricing/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://infotopin.com/about/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://infotopin.com/contact/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://infotopin.com/terms-and-conditions/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
