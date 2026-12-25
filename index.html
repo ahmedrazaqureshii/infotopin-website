@@ -189,14 +189,19 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(255,0,0,.22);back
 .info-card a{color:var(--red);font-weight:700;word-break:break-all}
 .article-meta{color:var(--muted);font-size:14px;margin-top:12px}
 .back-link{display:inline-flex;min-height:44px;align-items:center;font-weight:700;color:var(--red);text-decoration:none;margin-bottom:18px}
-footer{background:var(--soft);padding:44px 0 0}
+footer{background:#000;color:#fff;padding:44px 0 0}
+footer .logo{color:#fff}
+footer .logo-text span{color:#ff2e2e}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;padding-bottom:32px}
-.foot-grid p{font-size:14px;color:var(--muted);margin-top:12px}
-.foot-grid p a{color:var(--red);font-weight:700;word-break:break-all}
-footer h2{font-size:14.5px;margin-bottom:10px}
+.foot-grid p{font-size:14px;color:#e6e6e6;margin-top:12px}
+.foot-grid p a{color:#ff4d4d;font-weight:700;word-break:break-all}
+.foot-grid p a:hover{color:#fff}
+footer h2{font-size:14.5px;margin-bottom:10px;color:#fff}
 .foot-links{display:grid;gap:2px}
-.foot-links a{text-decoration:none;font-size:14px;padding:6px 0;min-height:34px;display:inline-flex;align-items:center;color:#444}
-.foot-bottom{box-shadow:0 -1px 0 var(--soft2);padding:18px 0 calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot-links a{text-decoration:none;font-size:14px;padding:6px 0;min-height:34px;display:inline-flex;align-items:center;color:#c9c9c9}
+.foot-links a:hover{color:#ff2e2e}
+footer a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:4px}
+.foot-bottom{padding:18px 0 calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;font-size:13px;color:#b8b8b8}
 /* Infographics */
 .info-graphic{background:var(--soft);border-radius:18px;padding:26px}
 .info-cap{font-size:13px;color:var(--muted);text-align:center;margin-top:16px}
