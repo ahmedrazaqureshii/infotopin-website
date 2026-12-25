@@ -986,7 +986,9 @@ mask-image:linear-gradient(to bottom,#000 calc(100% - 30px),transparent 100%)}
 /* How it works: clearly readable. Wider container, bigger cards and type,
    short titles, tall visuals, no tiny text. Five in a row only when each
    card can stay about 220px wide; below that 3 plus 2, then stacked. */
-.how-wide{width:min(1320px,100% - 48px)}
+.how-wide{width:min(1080px,100% - 48px)}
+section.how-sec{padding:40px 0}
+.how-wide .sec-head{margin-bottom:20px}
 .how-wide .sec-head p{font-size:17px}
 .how-wide .how-fig{padding:28px;border-radius:20px}
 .how-wide .how-wrap{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr)}
@@ -1047,59 +1049,64 @@ mask-image:linear-gradient(to bottom,#000 calc(100% - 30px),transparent 100%)}
 .how-wide .how-fig .info-cap{font-size:16.5px;line-height:1.5}
 }
 
-/* How it works v2: one black you-card + automatic 2x2 panel. Sans, left aligned. */
+/* How it works v2: one black you-card + automatic 2x2 panel. Sans, left aligned.
+   Compact size, about 20 to 25 percent smaller, same design. */
 .how-wide .how-fig.how2-fig{padding:0;background:transparent;border-radius:0;box-shadow:none}
-.how2{display:grid;grid-template-columns:minmax(0,34fr) 64px minmax(0,66fr);align-items:stretch;font-family:"Public Sans",system-ui,sans-serif;text-align:left}
+.how2{display:grid;grid-template-columns:minmax(0,34fr) 48px minmax(0,66fr);align-items:stretch;font-family:"Public Sans",system-ui,sans-serif;text-align:left}
 .how2 *{font-family:"Public Sans",system-ui,sans-serif}
-.how2-you{background:#000;color:#fff;border-radius:24px;padding:40px 36px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 18px 44px rgba(0,0,0,.18)}
-.how2-label{display:block;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}
+.how2-you{background:#000;color:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 14px 36px rgba(0,0,0,.18)}
+.how2-label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}
 .how2-you .how2-label{color:#ff6b6b}
-.how2-you h3{font-size:36px;font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:14px 0 28px;color:#fff}
-.how2-input{display:flex;align-items:center;gap:12px;background:#fff;color:#000;border-radius:14px;padding:19px 20px;font-size:17px;font-weight:700;line-height:1.3}
-.how2-input+.how2-input{margin-top:14px}
-.how2-input svg{width:20px;height:20px;flex:none;color:var(--red)}
-.how2-you p{color:#d6d6d6;font-size:16px;line-height:1.5;margin-top:26px}
-.how2-arrow{display:grid;place-items:center;align-self:center;justify-self:center;width:50px;height:50px;border-radius:50%;background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(188,2,2,.32);z-index:1}
-.how2-arrow svg{width:24px;height:24px;display:block}
-.how2-auto{background:#efefef;border-radius:24px;padding:32px;box-shadow:0 18px 44px rgba(0,0,0,.08)}
-.how2-auto>.how2-label{color:var(--red);margin-bottom:20px}
-.how2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.how2-card{background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(0,0,0,.05)}
-.how2-head{display:flex;align-items:flex-start;gap:13px}
-.how2-num{width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none;font-size:16px;font-weight:800;line-height:1;margin-top:1px}
-.how2-head h3{font-size:20px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:#000}
-.how2-sub{display:block;font-size:15px;font-weight:600;color:var(--muted);line-height:1.4;margin-top:3px}
-.how2-vis{margin-top:auto;padding-top:22px}
-.how2-example b{display:block;font-size:19px;font-weight:700;line-height:1.3;color:#000}
-.how2-example span{display:block;font-size:15.5px;line-height:1.55;color:#3d3d3d;margin-top:7px}
-.how2-pins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.how2-pins img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:12px;display:block}
-.how2-bars{display:grid;gap:16px}
-.how2-bar span{display:block;font-size:15px;font-weight:700;line-height:1.3;color:#000;margin-bottom:7px}
-.how2-bar .track{display:block;height:10px;border-radius:99px;background:#e8e8e8;overflow:hidden}
+.how2-you h3{font-size:30px;font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:10px 0 20px;color:#fff}
+.how2-input{display:flex;align-items:center;gap:10px;background:#fff;color:#000;border-radius:12px;height:48px;padding:0 16px;font-size:15px;font-weight:700;line-height:1.3}
+.how2-input+.how2-input{margin-top:10px}
+.how2-input svg{width:18px;height:18px;flex:none;color:var(--red)}
+.how2-you p{color:#d6d6d6;font-size:14.5px;line-height:1.5;margin-top:18px}
+.how2-arrow{display:grid;place-items:center;align-self:center;justify-self:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(188,2,2,.32);z-index:1}
+.how2-arrow svg{width:20px;height:20px;display:block}
+.how2-auto{background:#efefef;border-radius:20px;padding:20px;box-shadow:0 14px 36px rgba(0,0,0,.08)}
+.how2-auto>.how2-label{color:var(--red);margin-bottom:14px}
+.how2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.how2-card{background:#fff;border-radius:16px;padding:18px;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.how2-head{display:flex;align-items:flex-start;gap:10px}
+.how2-num{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none;font-size:14px;font-weight:800;line-height:1;margin-top:1px}
+.how2-head h3{font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:#000}
+.how2-sub{display:block;font-size:14px;font-weight:600;color:var(--muted);line-height:1.4;margin-top:2px}
+.how2-vis{margin-top:auto;padding-top:16px}
+.how2-example b{display:block;font-size:16px;font-weight:700;line-height:1.3;color:#000}
+.how2-example span{display:block;font-size:14px;line-height:1.5;color:#3d3d3d;margin-top:5px}
+.how2-pins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.how2-pins img{width:100%;height:110px;object-fit:cover;border-radius:10px;display:block}
+.how2-bars{display:grid;gap:11px}
+.how2-bar span{display:block;font-size:14px;font-weight:700;line-height:1.3;color:#000;margin-bottom:5px}
+.how2-bar .track{display:block;height:8px;border-radius:99px;background:#e8e8e8;overflow:hidden}
 .how2-bar .track i{display:block;height:100%;border-radius:99px;background:#000}
 .how2-bar:first-child .track i{background:var(--red)}
-.how2-cal{display:flex;align-items:center;gap:18px}
-.how2-cal img{width:86px;height:129px;object-fit:cover;border-radius:12px;display:block;flex:none}
-.how2-cal b{display:block;font-size:24px;font-weight:700;line-height:1.25;color:#000}
-.how2-cal span{display:block;font-size:16px;color:var(--muted);line-height:1.45;margin-top:4px}
+.how2-cal{display:flex;align-items:center;gap:14px}
+.how2-cal img{width:64px;height:96px;object-fit:cover;border-radius:10px;display:block;flex:none}
+.how2-cal b{display:block;font-size:20px;font-weight:700;line-height:1.25;color:#000}
+.how2-cal span{display:block;font-size:14.5px;color:var(--muted);line-height:1.45;margin-top:3px}
 @media(max-width:1024px){
 .how2{grid-template-columns:minmax(0,1fr)}
-.how2-you{padding:34px 32px}
-.how2-arrow{margin:14px auto;transform:rotate(90deg)}
-.how2-auto{padding:28px}
+.how2-you{padding:28px}
+.how2-arrow{margin:10px auto;transform:rotate(90deg)}
+.how2-auto{padding:20px}
 }
 @media(max-width:640px){
-.how-wide .sec-head p{font-size:16.5px;line-height:1.55}
-.how2-you{padding:30px 24px;border-radius:22px}
-.how2-you h3{font-size:30px;margin:12px 0 24px}
-.how2-input{padding:17px 18px;font-size:16.5px}
-.how2-auto{padding:24px 18px;border-radius:22px}
-.how2-grid{grid-template-columns:minmax(0,1fr);gap:14px}
-.how2-card{padding:24px 22px}
-.how2-vis{padding-top:20px}
-.how2-cal img{width:78px;height:117px}
-.how2-cal b{font-size:22px}
+section.how-sec{padding:32px 0}
+.how-wide .sec-head{margin-bottom:16px}
+.how-wide .sec-head p{font-size:16px;line-height:1.5}
+.how2-you{padding:24px 20px;border-radius:18px}
+.how2-you h3{font-size:27px;margin:10px 0 18px}
+.how2-input{height:48px;padding:0 16px;font-size:15px}
+.how2-you p{margin-top:16px}
+.how2-auto{padding:16px;border-radius:18px}
+.how2-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+.how2-card{padding:18px}
+.how2-vis{padding-top:14px}
+.how2-pins img{height:110px}
+.how2-cal img{width:62px;height:93px}
+.how2-cal b{font-size:20px}
 }
 </style>
 </head>
@@ -1139,7 +1146,7 @@ mask-image:linear-gradient(to bottom,#000 calc(100% - 30px),transparent 100%)}
 </div>
 </div></div>
 
-<section class="soft"><div class="wrap how-wide">
+<section class="soft how-sec"><div class="wrap how-wide">
 <div class="sec-head"><h2>How it works</h2><p>You do step 1 only. InfoToPin does the rest automatically.</p></div>
 <figure class="info-graphic how-fig how2-fig" style="margin:0" role="img" aria-label="How it works. You do only this: add your keyword and article link. That is your only work. InfoToPin does the rest automatically. Step 2, writes viral title and description. Step 3, creates pin variations using extracted images. Step 4, selects best viral annotations. Step 5, publishes or schedules on Pinterest.">
 <div class="how2" aria-hidden="true">
