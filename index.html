@@ -1139,6 +1139,40 @@ header .burger{display:block}
 header .nav-links{position:absolute;top:100%;left:calc(50% - 50vw);right:auto;width:100vw;z-index:201;pointer-events:auto}
 header .nav-links.open{display:flex}
 }
+
+/* Compare plans: white grouped table, grey row lines */
+.compare-wrap{margin-top:38px;background:#fff;border:1px solid #e5e5e5;border-radius:10px;overflow:hidden}
+.compare{width:100%;table-layout:fixed;border-collapse:collapse;background:#fff;border-radius:0;margin-top:0;font-family:"Inter",system-ui,-apple-system,sans-serif;font-size:14.5px;color:#262626}
+.compare th,.compare td{padding:13px 18px;text-align:center;vertical-align:middle;border-bottom:1px solid #e9e9e9;overflow-wrap:break-word}
+.compare th:first-child,.compare td:first-child{width:40%;text-align:left;font-weight:500}
+.compare thead th{background:#fff;font-family:"Inter",system-ui,-apple-system,sans-serif;font-size:14px;font-weight:600;padding-top:15px;padding-bottom:15px}
+.compare thead th:first-child{color:#666;font-weight:500}
+.compare thead .plan-starter{color:#000}
+.compare thead .plan-agency{color:#159947}
+.compare thead .plan-enterprise{color:var(--red)}
+.compare tbody tr{background:#fff}
+.compare tbody tr:nth-child(even){background:#fff}
+.compare tbody tr:last-child td{border-bottom:none}
+.compare .group td{background:#f4f4f4;text-align:left;font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#555;padding-top:9px;padding-bottom:9px}
+.compare .yes{color:#159947;font-weight:700;font-size:17px;line-height:1}
+.compare .no{color:#c6c6c6;font-weight:500;font-size:16px;line-height:1}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:640px){
+.compare-wrap{margin-top:30px;border-radius:8px}
+.compare{font-size:13px}
+.compare th,.compare td{padding:11px 5px}
+.compare th:first-child,.compare td:first-child{width:37%;padding-left:12px;padding-right:6px}
+.compare thead th{font-size:12px;letter-spacing:-.01em;padding-top:13px;padding-bottom:13px}
+.compare .group td{font-size:10.5px;padding-top:8px;padding-bottom:8px}
+.compare .yes{font-size:16px}
+.compare .no{font-size:15px}
+}
+@media(max-width:380px){
+.compare{font-size:12.5px}
+.compare th,.compare td{padding:10px 3px}
+.compare th:first-child,.compare td:first-child{padding-left:10px}
+.compare thead th{font-size:11px;letter-spacing:-.02em}
+}
 </style>
 </head>
 <body>
@@ -1335,21 +1369,23 @@ header .nav-links.open{display:flex}
 <ul><li>Everything in Agency</li><li>Unlimited templates and variations</li><li>Extract images from article links</li><li>Best viral annotations</li><li>Fully automatic publish or schedule</li><li>Download CSV</li><li>Large batches</li><li>Saved keyword research</li><li>Automatic draft check</li></ul>
 <a class="btn btn-dark" href="https://pinlyt-studio-preview-20261214.vercel.app/studio" target="_blank" rel="noopener">Start with Enterprise</a></div>
 </div>
-<table class="compare" style="background:#fff">
-<thead><tr><th scope="col">Compare plans</th><th scope="col">Starter</th><th scope="col">Agency</th><th scope="col">Enterprise</th></tr></thead>
+<div class="compare-wrap"><table class="compare" aria-label="Compare plans">
+<thead><tr><th scope="col">Feature</th><th scope="col" class="plan-starter">Starter</th><th scope="col" class="plan-agency">Agency</th><th scope="col" class="plan-enterprise">Enterprise</th></tr></thead>
 <tbody>
-<tr><td>Unlimited templates</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Unlimited variations</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Extract images from article links</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Viral title and description</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Best viral annotations</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Fully automatic publish or schedule</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Download CSV</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>All pin sizes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Brand Kit</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>CSV batch pins</td><td class="no">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><td>Automatic draft check</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-</tbody></table>
+<tr class="group"><td colspan="4">Creation</td></tr>
+<tr><td>Unlimited templates</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Unlimited variations</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Extract images from article links</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Viral title and description</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Best viral annotations</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>All pin sizes</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Brand Kit</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr class="group"><td colspan="4">Automation</td></tr>
+<tr><td>Fully automatic publish or schedule</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Download CSV</td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>CSV batch pins</td><td><span class="no" aria-hidden="true">×</span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+<tr><td>Automatic draft check</td><td><span class="no" aria-hidden="true">×</span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+</tbody></table></div>
 <p style="text-align:center;color:var(--muted);font-size:14px;margin-top:22px">Questions? <a href="mailto:contact@infotopin.com" style="color:var(--red);font-weight:700">contact@infotopin.com</a></p>
 </div></section>
 
